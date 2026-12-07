@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StroyPlan.WPF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77b5c4279505809d546b0ccd702149c4a7d02c15")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e6c50279eff882afba4fcafc729ec5836412c07")]
 [assembly: System.Reflection.AssemblyProductAttribute("StroyPlan.WPF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StroyPlan.WPF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,16 @@
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.csproj.AssemblyReference.cache
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.AssemblyInfoInputs.cache
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.AssemblyInfo.cs
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.csproj.CoreCompileInputs.cache
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.sourcelink.json
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\bin\Debug\net8.0\StroyPlan.Data.deps.json
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\bin\Debug\net8.0\StroyPlan.Data.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\bin\Debug\net8.0\StroyPlan.Data.pdb
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\bin\Debug\net8.0\StroyPlan.Core.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\bin\Debug\net8.0\StroyPlan.Core.pdb
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPla.37268591.Up2Date
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\refint\StroyPlan.Data.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\StroyPlan.Data.pdb
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.Data\obj\Debug\net8.0\ref\StroyPlan.Data.dll

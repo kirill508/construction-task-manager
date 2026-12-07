@@ -9,7 +9,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\StroyPlan.Core\StroyPlan.Core.csproj" />
+    <ProjectReference Include="..\StroyPlan.Data\StroyPlan.Data.csproj" />
   </ItemGroup>
 
 </Project>

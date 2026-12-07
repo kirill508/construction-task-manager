@@ -1,0 +1,176 @@
+{
+  "Objects": [
+    {
+      "Id": "62840a19-fe36-418d-893d-3ae3f291c1c2",
+      "Name": "\u0416\u041A \u0421\u043E\u043B\u043D\u0435\u0447\u043D\u044B\u0439",
+      "Address": "",
+      "Description": "",
+      "ResponsiblePerson": ""
+    },
+    {
+      "Id": "5a793db5-4a9f-4d00-9383-7d6bb7ed00df",
+      "Name": "\u0411\u0438\u0437\u043D\u0435\u0441-\u0446\u0435\u043D\u0442\u0440 \u041F\u043B\u0430\u0437\u0430",
+      "Address": "",
+      "Description": "",
+      "ResponsiblePerson": "\u0438\u0432\u0430\u043D\u043E\u0432"
+    },
+    {
+      "Id": "7349e072-53d5-4618-b239-eb2c2599f490",
+      "Name": "\u041D\u043E\u0432\u044B\u0439 \u043E\u0431\u044A\u0435\u043A\u0442",
+      "Address": "",
+      "Description": "",
+      "ResponsiblePerson": ""
+    },
+    {
+      "Id": "4dbf5377-d363-495a-b32b-8e1d4c657313",
+      "Name": "\u041D\u043E\u0432\u044B\u0439 \u043E\u0431\u044A\u0435\u043A\u0442",
+      "Address": "",
+      "Description": "",
+      "ResponsiblePerson": ""
+    }
+  ],
+  "Tasks": [
+    {
+      "Id": "16827ec8-c058-482b-bb62-fe045c048dde",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:46:18.948667+03:00",
+      "EndDate": "2026-12-02T02:46:18.9486671+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 2,
+      "AssigneeId": "79a1759a-df2f-4bbb-85f9-5a7907ebd53f",
+      "ObjectId": "62840a19-fe36-418d-893d-3ae3f291c1c2",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "a2279603-d86e-4cdc-ae21-ec00cb2a5ca7",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:46:21.0663531+03:00",
+      "EndDate": "2026-12-02T02:46:21.0663532+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 1,
+      "AssigneeId": "81f7b186-905f-46ca-9ab7-949fa5ca2782",
+      "ObjectId": "62840a19-fe36-418d-893d-3ae3f291c1c2",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "f40ec4f5-6e4f-4470-948d-113c2e40870a",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:53:49.1511399+03:00",
+      "EndDate": "2026-12-02T02:53:49.1511401+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "00000000-0000-0000-0000-000000000000",
+      "ObjectId": "62840a19-fe36-418d-893d-3ae3f291c1c2",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "29e39272-ced4-4e2f-92d2-a84926a5a256",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:53:52.8526064+03:00",
+      "EndDate": "2026-12-02T02:53:52.8526065+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "00000000-0000-0000-0000-000000000000",
+      "ObjectId": "62840a19-fe36-418d-893d-3ae3f291c1c2",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "e0b2ce3b-7983-4bf4-80e5-cce3cb255521",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:54:06.086864+03:00",
+      "EndDate": "2026-12-02T02:54:06.0868641+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 2,
+      "AssigneeId": "00000000-0000-0000-0000-000000000000",
+      "ObjectId": "5a793db5-4a9f-4d00-9383-7d6bb7ed00df",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "4b122e04-4613-470f-9dae-55cb2cfb81d6",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T02:55:44.9593463+03:00",
+      "EndDate": "2026-12-02T02:55:44.9593465+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "00000000-0000-0000-0000-000000000000",
+      "ObjectId": "5a793db5-4a9f-4d00-9383-7d6bb7ed00df",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "05834f51-d670-45c0-96df-d01171cfbceb",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T03:09:07.8805893+03:00",
+      "EndDate": "2026-12-02T03:09:07.8805895+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "81f7b186-905f-46ca-9ab7-949fa5ca2782",
+      "ObjectId": "4dbf5377-d363-495a-b32b-8e1d4c657313",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "00ba1112-71e4-4a27-a1bd-167fa6c6a3e0",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T03:09:11.9311669+03:00",
+      "EndDate": "2026-12-02T03:09:11.9311671+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "81f7b186-905f-46ca-9ab7-949fa5ca2782",
+      "ObjectId": "4dbf5377-d363-495a-b32b-8e1d4c657313",
+      "SubTasks": [],
+      "Attachments": []
+    },
+    {
+      "Id": "ac6c0187-a17d-4ce9-a4f5-8e3b1d2f2257",
+      "Title": "\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430",
+      "Description": "",
+      "StartDate": "2026-11-25T03:09:12.1527337+03:00",
+      "EndDate": "2026-12-02T03:09:12.1527339+03:00",
+      "Priority": 1,
+      "Stage": 0,
+      "Status": 0,
+      "AssigneeId": "81f7b186-905f-46ca-9ab7-949fa5ca2782",
+      "ObjectId": "4dbf5377-d363-495a-b32b-8e1d4c657313",
+      "SubTasks": [],
+      "Attachments": []
+    }
+  ],
+  "Users": [
+    {
+      "Id": "81f7b186-905f-46ca-9ab7-949fa5ca2782",
+      "FullName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0418.\u0418. (\u0411\u0440\u0438\u0433\u0430\u0434\u0438\u0440)",
+      "Role": 0,
+      "Phone": "",
+      "Email": ""
+    },
+    {
+      "Id": "79a1759a-df2f-4bbb-85f9-5a7907ebd53f",
+      "FullName": "\u041F\u0435\u0442\u0440\u043E\u0432 \u041F.\u041F. (\u0418\u043D\u0436\u0435\u043D\u0435\u0440)",
+      "Role": 0,
+      "Phone": "",
+      "Email": ""
+    }
+  ]
+}

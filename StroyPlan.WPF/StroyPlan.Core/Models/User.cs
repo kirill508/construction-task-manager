@@ -9,5 +9,10 @@ namespace StroyPlan.Core.Models
         public UserRole Role { get; set; } = UserRole.Worker;
         public string Phone { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
+
+        public override string ToString()
+        {
+            return FullName;
+        }
     }
 }

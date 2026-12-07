@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StroyPlan.Core", "StroyPlan
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StroyPlan.Data", "StroyPlan.Data\StroyPlan.Data.csproj", "{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StroyPlan.Tests", "StroyPlan.Tests\StroyPlan.Tests.csproj", "{B77FF50C-A427-4E5B-B27B-27045675DA3F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B77FF50C-A427-4E5B-B27B-27045675DA3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B77FF50C-A427-4E5B-B27B-27045675DA3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B77FF50C-A427-4E5B-B27B-27045675DA3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B77FF50C-A427-4E5B-B27B-27045675DA3F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

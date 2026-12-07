@@ -24,3 +24,14 @@ C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debu
 C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\StroyPlan.Core.pdb
 C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\StroyPlan.WPF.csproj.AssemblyReference.cache
 C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\StroyPla.06D7C3B5.Up2Date
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\StroyPlan.WPF_MarkupCompile.lref
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\StroyPlan.Data.dll
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\bin\Debug\net8.0-windows\StroyPlan.Data.pdb
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\Styles\LightTheme.baml
+C:\Users\MyPC\Documents\GitHub\TeoRiYa_PrOg\StroyPlan.WPF\StroyPlan.WPF\obj\Debug\net8.0-windows\Styles\DarkTheme.baml

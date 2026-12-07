@@ -3,32 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.data\\services\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|solutionrelative:stroyplan.data\\services\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\services\\themeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\services\\themeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.data\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|solutionrelative:stroyplan.data\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\constructionobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\constructionobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -39,16 +19,84 @@
       "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\darktheme.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\darktheme.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\converters\\stageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\converters\\stageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\converters\\priorityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\converters\\priorityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|solutionrelative:stroyplan.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|solutionrelative:stroyplan.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\constructionobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\constructionobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB281DC-531D-4797-B782-6C1819CC879B}|StroyPlan.Core\\StroyPlan.Core.csproj|solutionrelative:stroyplan.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.data\\services\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|solutionrelative:stroyplan.data\\services\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.data\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{475CBEB7-982C-4A7A-A86E-2F33CEC63C16}|StroyPlan.Data\\StroyPlan.Data.csproj|solutionrelative:stroyplan.data\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.tests\\e2etests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|solutionrelative:stroyplan.tests\\e2etests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.tests\\stroyplan.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B77FF50C-A427-4E5B-B27B-27045675DA3F}|StroyPlan.Tests\\StroyPlan.Tests.csproj|solutionrelative:stroyplan.tests\\stroyplan.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\colors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\colors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|c:\\users\\mypc\\documents\\github\\teoriya_prog\\stroyplan.wpf\\stroyplan.wpf\\styles\\lighttheme.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3E4CB988-C1AD-46C4-A44F-618CB875272E}|StroyPlan.WPF\\StroyPlan.WPF.csproj|solutionrelative:stroyplan.wpf\\styles\\lighttheme.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -63,110 +111,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ProjectRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\ProjectRepository.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Data\\Services\\ProjectRepository.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\ProjectRepository.cs",
-              "RelativeToolTip": "StroyPlan.Data\\Services\\ProjectRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Title": "ThemeService.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Services\\ThemeService.cs",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Services\\ThemeService.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Services\\ThemeService.cs",
+              "RelativeToolTip": "StroyPlan.WPF\\Services\\ThemeService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwB0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T13:03:49.206Z",
+              "WhenOpened": "2026-11-25T12:52:31.504Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "JsonStorageService.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\JsonStorageService.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Data\\Services\\JsonStorageService.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\JsonStorageService.cs",
-              "RelativeToolTip": "StroyPlan.Data\\Services\\JsonStorageService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCQAAAABAAAAAAAAAA==",
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "StroyPlan.WPF\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAACUBAAAAAAAAAAAqwDYBAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T13:03:02.926Z",
+              "WhenOpened": "2026-11-24T21:42:54.613Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Task.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Task.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Task.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Task.cs",
-              "RelativeToolTip": "StroyPlan.Core\\Models\\Task.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAIwBQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T11:19:34.287Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\User.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\User.cs",
-              "RelativeToolTip": "StroyPlan.Core\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T11:18:53.594Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ConstructionObject.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\ConstructionObject.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\ConstructionObject.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\ConstructionObject.cs",
-              "RelativeToolTip": "StroyPlan.Core\\Models\\ConstructionObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T11:18:02.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Project.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Project.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Project.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Project.cs",
-              "RelativeToolTip": "StroyPlan.Core\\Models\\Project.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T11:12:48.896Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Enums.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Enums.cs",
-              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Enums.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Enums.cs",
-              "RelativeToolTip": "StroyPlan.Core\\Models\\Enums.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T11:10:38.663Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml.cs",
-              "RelativeDocumentMoniker": "StroyPlan.WPF\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml.cs",
-              "RelativeToolTip": "StroyPlan.WPF\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-07T12:52:10.174Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\views\\MainWindow.xaml",
               "RelativeDocumentMoniker": "StroyPlan.WPF\\views\\MainWindow.xaml",
@@ -178,39 +148,272 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml",
-              "RelativeDocumentMoniker": "StroyPlan.WPF\\App.xaml",
-              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml",
-              "RelativeToolTip": "StroyPlan.WPF\\App.xaml",
+              "DocumentIndex": 7,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Styles\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\DarkTheme.xaml",
+              "RelativeToolTip": "StroyPlan.WPF\\Styles\\DarkTheme.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-10-07T12:52:16.233Z",
+              "WhenOpened": "2026-11-24T22:51:06.885Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "Colors.xaml",
               "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\Colors.xaml",
               "RelativeDocumentMoniker": "StroyPlan.WPF\\Styles\\Colors.xaml",
               "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\Colors.xaml",
               "RelativeToolTip": "StroyPlan.WPF\\Styles\\Colors.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-10-07T13:08:28.94Z",
+              "WhenOpened": "2026-11-24T23:01:55.759Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\App.xaml",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml",
+              "RelativeToolTip": "StroyPlan.WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T22:52:26.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "RelativeToolTip": "StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T11:21:06.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\App.xaml.cs",
+              "RelativeToolTip": "StroyPlan.WPF\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:21:18.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\views\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "StroyPlan.WPF\\views\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\views\\MainWindow.xaml.cs",
               "RelativeToolTip": "StroyPlan.WPF\\views\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-07T12:48:45.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Converters\\StageConverter.cs",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Converters\\StageConverter.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Converters\\StageConverter.cs",
+              "RelativeToolTip": "StroyPlan.WPF\\Converters\\StageConverter.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T23:59:49.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "StroyPlan.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T00:21:12.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\IntegrationTests.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Tests\\IntegrationTests.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\IntegrationTests.cs",
+              "RelativeToolTip": "StroyPlan.Tests\\IntegrationTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T00:27:11.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConstructionObject.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\ConstructionObject.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\ConstructionObject.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\ConstructionObject.cs",
+              "RelativeToolTip": "StroyPlan.Core\\Models\\ConstructionObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T11:18:02.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PriorityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Converters\\PriorityConverter.cs",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Converters\\PriorityConverter.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Converters\\PriorityConverter.cs",
+              "RelativeToolTip": "StroyPlan.WPF\\Converters\\PriorityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:06:20.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Enums.cs",
+              "RelativeToolTip": "StroyPlan.Core\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:18:57.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Project.cs",
+              "RelativeToolTip": "StroyPlan.Core\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:18:55.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Data\\Services\\ProjectRepository.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\ProjectRepository.cs",
+              "RelativeToolTip": "StroyPlan.Data\\Services\\ProjectRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwCcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T13:03:49.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JsonStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\JsonStorageService.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Data\\Services\\JsonStorageService.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Data\\Services\\JsonStorageService.cs",
+              "RelativeToolTip": "StroyPlan.Data\\Services\\JsonStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:18:23.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "E2ETests.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\E2ETests.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Tests\\E2ETests.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\E2ETests.cs",
+              "RelativeToolTip": "StroyPlan.Tests\\E2ETests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T00:35:20.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\User.cs",
+              "RelativeToolTip": "StroyPlan.Core\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T00:08:21.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "StroyPlan.Core\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Core\\Models\\Task.cs",
+              "RelativeToolTip": "StroyPlan.Core\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T23:26:09.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StroyPlan.Tests",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\StroyPlan.Tests.csproj",
+              "RelativeDocumentMoniker": "StroyPlan.Tests\\StroyPlan.Tests.csproj",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.Tests\\StroyPlan.Tests.csproj",
+              "RelativeToolTip": "StroyPlan.Tests\\StroyPlan.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T00:22:59.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\Colors.xaml",
+              "RelativeToolTip": "StroyPlan.WPF\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAgBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T22:51:09.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "ToolTip": "C:\\Users\\MyPC\\Documents\\GitHub\\TeoRiYa_PrOg\\StroyPlan.WPF\\StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "RelativeToolTip": "StroyPlan.WPF\\Styles\\LightTheme.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T22:51:03.728Z",
               "EditorCaption": ""
             }
           ]
